@@ -1,0 +1,20 @@
+# File konfigurasi lokal
+.env
+
+# File sementara
+*.log
+*.tmp
+*.bak
+
+# Cache
+.cache/
+tmp/
+
+# Folder dependency jika digunakan
+/vendor/
+/node_modules/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
