@@ -1,7 +1,7 @@
 <?php
 
 $host = "localhost";
-$db   = "db_sipeg_store";
+$db   = "db_toko_shinta";
 $user = "root";
 $pass = "";
 
