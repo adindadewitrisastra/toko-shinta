@@ -33,5 +33,5 @@ TOKO SHINTA merupakan aplikasi berbasis web yang dibuat untuk membantu pengelola
 7. Buka "http://localhost/toko-shinta/public/" di browser.
 
 # Pengembang
-* **Ika Putri Nadira** — *(Front-end / UI & Dokumentasi)*
+* **Ika Putri Nadira** — *(Front-end / UI & Dokumentasi)* - *ikaputrii012@gmail.com*
 * **Adinda Dewi Trisastra** — *(Project Manager, Back-end / Database & Integrasi)*
