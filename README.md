@@ -32,6 +32,6 @@ TOKO SHINTA merupakan aplikasi berbasis web yang dibuat untuk membantu pengelola
 6. Sesuaikan konfigurasi database pada "app/config/database.php".
 7. Buka "http://localhost/toko-shinta/public/" di browser.
 
-# Pengembang 
-
-TOKO SHINTA
+# Pengembang
+* **Ika Putri Nadira** — *(Front-end / UI & Dokumentasi)*
+* **Adinda Dewi Trisastra** — *(Project Manager, Back-end / Database & Integrasi)*
