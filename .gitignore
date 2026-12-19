@@ -1,5 +1,5 @@
-# File konfigurasi lokal
-.env
+# File konfigurasi lokal/sensitif
+app/config/database.php.env
 
 # File sementara
 *.log
@@ -14,7 +14,7 @@ tmp/
 /vendor/
 /node_modules/
 
-# File sistem operasi
+# File sistem operasi & sampah lokal
 .DS_Store
 Thumbs.db
-desktop.ini
+*.log
